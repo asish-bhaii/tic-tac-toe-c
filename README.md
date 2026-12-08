@@ -1,4 +1,4 @@
-<img width="488" height="627" alt="image" src="https://github.com/user-attachments/assets/2e82efe6-98cd-40da-8a4a-01e9e2ae9c02" /># 🎮 Tic Tac Toe Game in C
+ 🎮 Tic Tac Toe Game in C
 
 A fun and interactive **Tic Tac Toe game** developed using C programming, where you play against a computer with three different difficulty levels.
 
